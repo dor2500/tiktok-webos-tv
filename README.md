@@ -73,3 +73,7 @@ ares-install -d tv dist/com.dorp.tiktok.tv_1.1.0_all.ipk
 # Launch TikTok on the TV
 ares-launch -d tv com.dorp.tiktok.tv
 ```
+
+## תנאי שימוש ופרטיות | Terms and Privacy
+
+[תנאי שימוש | Terms of Use](TERMS.md) · [מדיניות פרטיות | Privacy Policy](PRIVACY.md)
